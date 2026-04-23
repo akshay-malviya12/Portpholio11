@@ -1,0 +1,450 @@
+/* ================================
+   ROOT RESET (VERY IMPORTANT)
+================================ */
+html,
+body,
+#root {
+  height: 100%;
+  padding: 0;        /* <- important */
+  margin: 0;         /* <- important */
+}
+
+/* ================================
+   APP LAYOUT
+================================ */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Middle section: Sidebar + Content */
+.app-body {
+  flex: 1;
+  display: flex;
+  width: 100%;
+}
+
+/* ================================
+   SIDEBAR
+================================ */
+.sidebar {
+  width: 200px;
+  background: #531dac;
+  min-height: 100vh;
+  text-align: center;
+}
+/* Desktop: left aligned */
+.sidebar .sidebar-item {
+   display: flex;
+  align-items: center;
+  gap: 14px;           /* more space */
+  font-weight: 500;
+}
+.sidebar-item i {
+  font-size: 1.5rem;   /* icon bigger */
+}
+/* Desktop: vertical menu */
+.sidebar .sidebar-items {
+   display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  gap: 11px;
+  padding-top: 45px;
+}
+
+/* Mobile: horizontal menu */
+@media (max-width: 576px) {
+   .app-body {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+  .sidebar .sidebar-items {
+   flex-direction: row;
+    justify-content:left;
+    flex-wrap: wrap;
+    gap: 30px;  
+     padding-top: 1px;
+  }
+
+  .sidebar .sidebar-item {
+    padding: 0px 0px;
+  }
+  .sidebar-item i {
+    font-size: 1.3rem; /* slightly smaller on mobile */
+  }
+}
+
+
+
+/* Mobile: centered */
+
+
+/* ================================
+   MAIN CONTENT
+================================ */
+.main-content {
+  flex: 1;
+  padding: 1.5rem;
+  background-color: #f5f3ff;
+}
+
+/* Dashboard Card (optional) */
+.dashboard-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(83, 29, 172, 0.1);
+}
+/* Navbar */
+.custom-navbar {
+  background-color: #4a1698 !important;
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link {
+  color: #ffffff !important;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #e0d7ff !important;
+}
+
+/* ================================
+   FOOTER
+================================ */
+.footer {
+   text-align: center;
+  background: linear-gradient(135deg, #535253, #676668);
+  padding-top: 0.75rem !important;   /* pehle 2–3 rem hota hai */
+  padding-bottom: 0.5rem !important;
+  font-size: 0.9rem;
+}
+.footer h5 {
+  margin-bottom: 0.4rem;
+  font-size: 1rem;
+}
+
+.footer p {
+  margin-bottom: 0.3rem;
+}
+
+.footer ul li {
+  margin-bottom: 0.25rem;
+}
+.footer hr {
+  margin: 0.5rem 0;
+}
+
+.card-body-gray {
+  background-color: #676668;
+  
+}
+/* For Table */
+.table-card-body {
+  height: 980px;          /* set your desired height */
+  /* overflow: auto;         scroll if data is more */
+}
+
+.table-card-body .table-responsive {
+  height: 100%;
+}
+
+.table-card-body table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.table-card-body tbody tr td {
+  height: 48px; /* row height */
+}
+
+.custom-indigo {
+  color: #4B0082; /* Indigo color */
+  
+}
+
+.sort-icon {
+  margin-left: 18px;        /* ID ke right me */
+  color: #1a73e8;          /* Indo color (blue) */
+  font-size: 14px;
+  border: none;            /* no border */
+}
+
+
+/* ===== Table Header Styling ===== */
+.custom-table-header th {
+  background-color: #4a1698 !important;
+  color: #ffffff !important;
+  border: 1px solid #4a1698;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+/* Sort icon spacing */
+.custom-table-header th span {
+  margin-left: 6px;
+}
+
+/* Table border overall */
+.table {
+  border: 1px solid #dee2e6;
+}
+
+/* Row hover effect (professional feel) */
+.table-hover tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Selected row */
+.table-primary {
+  background-color: #e6e6b3 !important;
+}
+
+/* ================================
+   RESPONSIVE TEXT
+================================ */
+.responsive-text {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .responsive-text {
+    font-size: 1rem;
+  }
+  .custom-navbar {
+  background-color: #4a228b !important;
+}
+.small-m{
+  margin-top: auto;
+}
+.small-fs-size{
+  font-size: 14px;
+}
+}
+
+@media (max-width: 480px) {
+  .responsive-text {
+    font-size: 0.875rem;
+  }
+  .custom-navbar {
+  background-color: #4a228b !important;
+}
+.small-m{
+  margin-top: auto;
+}
+.small-fs-size{
+  font-size: 11px;
+}
+}
+.small-p {
+  font-size: 12px;
+  color: #6c757d;   /* light gray */
+}
+.small-fs{
+  font-size: 11px;
+}
+
+.small-fs-size{
+  font-size: 12.9px;
+}
+
+
+/* Form input size manage */
+/* @media (max-width: 575.98px) {
+  .email-input {
+    font-size: 14px;
+    padding: 6px 10px;
+    height: 38px; 
+    width:8px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .email-input-label {
+    font-size: 14px;
+  }
+} */
+
+@media (min-width: 1068px) and (max-width: 1107px) {
+  /* .profile-row {
+    align-items: stretch;
+  } */
+
+  /* .profile-left,
+  .profile-center,
+  .profile-right {
+    display: flex;
+    flex-direction: column;
+  } */
+
+  /* .profile-left > *,
+  .profile-center > *,
+  .profile-right > * {
+    flex: 1;
+  } */
+  .small-text{
+    font-size: 12px;
+  }
+}
+
+
+
+@media (max-width: 1068px) {
+  .profile-row {
+    flex-direction: column !important;
+  }
+
+  .profile-left,
+  .profile-center,
+  .profile-right {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .profile-center,
+  .profile-right {
+    margin-top: 15px;
+  }
+}
+
+
+
+/* 🔹 Default → Desktop Vertical */
+.profile-responsive {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.profile-img-section {
+  margin-bottom: 20px;
+}
+
+/* 🔥 1068px se niche → Side by Side */
+@media (max-width: 1068px) and (min-width: 769px) {
+
+  .profile-responsive {
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    gap: 30px;
+  }
+
+  .profile-img-section {
+    margin-bottom: 0;
+    flex: 0 0 160px;
+  }
+
+  .profile-info-section {
+    flex: 1;
+  }
+
+}
+
+/* 🔥 768px se niche → Phir se Vertical */
+@media (max-width: 768px) {
+
+  .profile-responsive {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .profile-img-section {
+    margin-bottom: 20px;
+  }
+
+  /* .responsive-text{
+     text-align: center;
+  } */
+
+}
+
+
+.logout-btn {
+  width: 100%;
+  font-size: 16px;
+  padding: 8px 18px;
+}
+
+/* 1107px se neeche small */
+@media (max-width: 1107px) {
+  .logout-btn {
+    width: 80%;
+    font-size: 11px !important;
+    padding: 5px 12px !important;
+  }
+}
+
+
+/* Default → Large */
+.responsive-btn {
+  font-size: 14px;
+  padding: 8px 14px;
+}
+
+/* 1068px se niche → Small */
+@media (max-width: 1068px) {
+  .responsive-btn {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+}
+
+/* 976px se niche → Phir normal size */
+@media (max-width: 976px) {
+  .responsive-btn {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+}
+
+
+/* Default → Normal */
+.responsive-btn {
+  font-size: 1rem;
+  padding: 0.375rem 0.75rem;
+}
+
+/* 🔥 1068px → 977px Small */
+@media (max-width: 1068px) and (min-width: 977px) {
+  .responsive-btn {
+    font-size: 0.75rem !important;
+    padding: 0.2rem 0.2rem !important;
+  }
+  .small-fs{
+  font-size: 26px;
+}
+}
+
+/* 🔥 976px se niche → Normal again */
+@media (max-width: 976px) {
+  .responsive-btn {
+    font-size: 1rem !important;
+    padding: 0.375rem 0.75rem !important;
+  }
+}
+
+/* Default → Show */
+.custom-hr {
+  display: block;
+  margin: 1px 0;
+}
+
+/* 768px se 1068px ke beech → Hide */
+@media (min-width: 768px) and (max-width: 1068px) {
+  .custom-hr {
+    display: none;
+  }
+}
+
+.small-table td,
+.small-table th {
+  padding: 6px 10px;
+  font-size: 13px;
+}
